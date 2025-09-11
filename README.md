@@ -39,13 +39,6 @@
 
 ---
 
-## GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LepharamRamchiary&theme=tokyonight&no-bg=true&no-frame=true&column=9" alt="GitHub Trophies" width="900"/>
-</p>
-
----
 ## GitHub Activity
 
 <p align="center">
