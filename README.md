@@ -1,4 +1,4 @@
-Hey folks 👋, I’m Lepharam Ramchiary, working as a Software Developer at Crew Captivators Solutions Pvt. Ltd.
+Hey folks 👋, I’m Lepharam Ramchiary, working as a Software Developer at Crew Captivators Solutions Pvt. Ltd. 
 
 Lat's🚀
 ![](https://github-readme-stats.vercel.app/api?username=LepharamRamchiary&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
